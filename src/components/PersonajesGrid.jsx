@@ -1,5 +1,5 @@
 import React from 'react'
-import Spinner from './spinner'
+import Spinner from './Spinner'
 import PersonajesItem  from './Personajesitem'
 
 const PersonajesGrid = ({items, isLoading}) => {
